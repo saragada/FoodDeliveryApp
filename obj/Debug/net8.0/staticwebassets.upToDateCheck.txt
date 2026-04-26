@@ -1,0 +1,7 @@
+wwwroot\images\Biryani.jpg
+wwwroot\images\BurgerImage.jpg
+wwwroot\images\d717b24f-4070-43f0-aaab-85844a4dca6a.jpg
+wwwroot\images\e134d48c-a9e2-4497-8da2-5a904464daef.jpg
+wwwroot\images\FriedRice.jpg
+wwwroot\images\Noodles.jpg
+wwwroot\images\Pizza.jpg

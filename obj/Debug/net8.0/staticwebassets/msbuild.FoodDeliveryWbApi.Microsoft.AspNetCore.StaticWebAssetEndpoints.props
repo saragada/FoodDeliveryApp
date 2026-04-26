@@ -1,0 +1,88 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/FoodDeliveryWbApi/images/Biryani.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Biryani.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-S5ms3WXaXsaMtDw3yDPlLrygEnvb5ToH2OSIPYY1LtA="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"89571"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022S5ms3WXaXsaMtDw3yDPlLrygEnvb5ToH2OSIPYY1LtA=\u0022"},{"Name":"Last-Modified","Value":"Mon, 13 Apr 2026 09:22:20 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FoodDeliveryWbApi/images/Biryani.xppmj670vl.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Biryani.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"xppmj670vl"},{"Name":"integrity","Value":"sha256-S5ms3WXaXsaMtDw3yDPlLrygEnvb5ToH2OSIPYY1LtA="},{"Name":"label","Value":"_content/FoodDeliveryWbApi/images/Biryani.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"89571"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022S5ms3WXaXsaMtDw3yDPlLrygEnvb5ToH2OSIPYY1LtA=\u0022"},{"Name":"Last-Modified","Value":"Mon, 13 Apr 2026 09:22:20 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FoodDeliveryWbApi/images/BurgerImage.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\BurgerImage.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-QVU9lUx3ZPyd7NGzTk8NrZ2R6SlujamapnDgAtnS/9c="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"67870"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022QVU9lUx3ZPyd7NGzTk8NrZ2R6SlujamapnDgAtnS/9c=\u0022"},{"Name":"Last-Modified","Value":"Mon, 13 Apr 2026 09:23:03 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FoodDeliveryWbApi/images/BurgerImage.nakc5lq2ea.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\BurgerImage.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"nakc5lq2ea"},{"Name":"integrity","Value":"sha256-QVU9lUx3ZPyd7NGzTk8NrZ2R6SlujamapnDgAtnS/9c="},{"Name":"label","Value":"_content/FoodDeliveryWbApi/images/BurgerImage.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"67870"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022QVU9lUx3ZPyd7NGzTk8NrZ2R6SlujamapnDgAtnS/9c=\u0022"},{"Name":"Last-Modified","Value":"Mon, 13 Apr 2026 09:23:03 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FoodDeliveryWbApi/images/d717b24f-4070-43f0-aaab-85844a4dca6a.1315iwogoj.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\d717b24f-4070-43f0-aaab-85844a4dca6a.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"1315iwogoj"},{"Name":"integrity","Value":"sha256-veYGgw5LV2cP69D/3LoaoJiFvGUbhoDjLFWGhREEXdY="},{"Name":"label","Value":"_content/FoodDeliveryWbApi/images/d717b24f-4070-43f0-aaab-85844a4dca6a.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"52639"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022veYGgw5LV2cP69D/3LoaoJiFvGUbhoDjLFWGhREEXdY=\u0022"},{"Name":"Last-Modified","Value":"Mon, 13 Apr 2026 10:25:17 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FoodDeliveryWbApi/images/d717b24f-4070-43f0-aaab-85844a4dca6a.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\d717b24f-4070-43f0-aaab-85844a4dca6a.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-veYGgw5LV2cP69D/3LoaoJiFvGUbhoDjLFWGhREEXdY="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"52639"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022veYGgw5LV2cP69D/3LoaoJiFvGUbhoDjLFWGhREEXdY=\u0022"},{"Name":"Last-Modified","Value":"Mon, 13 Apr 2026 10:25:17 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FoodDeliveryWbApi/images/e134d48c-a9e2-4497-8da2-5a904464daef.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\e134d48c-a9e2-4497-8da2-5a904464daef.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-5f4hjPBRjAsYINRImKNV6v\u002B5X4yQO/jA/2MxaQMwJik="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"548819"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00225f4hjPBRjAsYINRImKNV6v\u002B5X4yQO/jA/2MxaQMwJik=\u0022"},{"Name":"Last-Modified","Value":"Mon, 13 Apr 2026 14:00:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FoodDeliveryWbApi/images/e134d48c-a9e2-4497-8da2-5a904464daef.lsm2v0u76y.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\e134d48c-a9e2-4497-8da2-5a904464daef.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"lsm2v0u76y"},{"Name":"integrity","Value":"sha256-5f4hjPBRjAsYINRImKNV6v\u002B5X4yQO/jA/2MxaQMwJik="},{"Name":"label","Value":"_content/FoodDeliveryWbApi/images/e134d48c-a9e2-4497-8da2-5a904464daef.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"548819"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00225f4hjPBRjAsYINRImKNV6v\u002B5X4yQO/jA/2MxaQMwJik=\u0022"},{"Name":"Last-Modified","Value":"Mon, 13 Apr 2026 14:00:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FoodDeliveryWbApi/images/FriedRice.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\FriedRice.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-5f4hjPBRjAsYINRImKNV6v\u002B5X4yQO/jA/2MxaQMwJik="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"548819"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00225f4hjPBRjAsYINRImKNV6v\u002B5X4yQO/jA/2MxaQMwJik=\u0022"},{"Name":"Last-Modified","Value":"Mon, 13 Apr 2026 13:59:54 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FoodDeliveryWbApi/images/FriedRice.lsm2v0u76y.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\FriedRice.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"lsm2v0u76y"},{"Name":"integrity","Value":"sha256-5f4hjPBRjAsYINRImKNV6v\u002B5X4yQO/jA/2MxaQMwJik="},{"Name":"label","Value":"_content/FoodDeliveryWbApi/images/FriedRice.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"548819"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00225f4hjPBRjAsYINRImKNV6v\u002B5X4yQO/jA/2MxaQMwJik=\u0022"},{"Name":"Last-Modified","Value":"Mon, 13 Apr 2026 13:59:54 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FoodDeliveryWbApi/images/Noodles.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Noodles.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-7h5/aCPxLDyCEnRL13pZTamOqCwL0Mc3ymdayTaRCmA="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"222532"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00227h5/aCPxLDyCEnRL13pZTamOqCwL0Mc3ymdayTaRCmA=\u0022"},{"Name":"Last-Modified","Value":"Mon, 13 Apr 2026 13:52:56 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FoodDeliveryWbApi/images/Noodles.u5098o5jk4.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Noodles.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"u5098o5jk4"},{"Name":"integrity","Value":"sha256-7h5/aCPxLDyCEnRL13pZTamOqCwL0Mc3ymdayTaRCmA="},{"Name":"label","Value":"_content/FoodDeliveryWbApi/images/Noodles.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"222532"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00227h5/aCPxLDyCEnRL13pZTamOqCwL0Mc3ymdayTaRCmA=\u0022"},{"Name":"Last-Modified","Value":"Mon, 13 Apr 2026 13:52:56 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FoodDeliveryWbApi/images/Pizza.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Pizza.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-CG1duhC58bemlq6Fc5GJhT5l2W59DgVQm\u002BN0wfMdnVk="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"350972"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022CG1duhC58bemlq6Fc5GJhT5l2W59DgVQm\u002BN0wfMdnVk=\u0022"},{"Name":"Last-Modified","Value":"Mon, 13 Apr 2026 09:21:37 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FoodDeliveryWbApi/images/Pizza.w6woqkfnos.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Pizza.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"w6woqkfnos"},{"Name":"integrity","Value":"sha256-CG1duhC58bemlq6Fc5GJhT5l2W59DgVQm\u002BN0wfMdnVk="},{"Name":"label","Value":"_content/FoodDeliveryWbApi/images/Pizza.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"350972"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022CG1duhC58bemlq6Fc5GJhT5l2W59DgVQm\u002BN0wfMdnVk=\u0022"},{"Name":"Last-Modified","Value":"Mon, 13 Apr 2026 09:21:37 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

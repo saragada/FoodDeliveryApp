@@ -1,0 +1,743 @@
+{
+  "Version": 1,
+  "Hash": "9+LHEEQUgB6LJTk7jWsSYYvmm8xkFPemfOlq5Zfm5+s=",
+  "Source": "FoodDeliveryWbApi",
+  "BasePath": "_content/FoodDeliveryWbApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "FoodDeliveryWbApi\\wwwroot",
+      "Source": "FoodDeliveryWbApi",
+      "ContentRoot": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\",
+      "BasePath": "_content/FoodDeliveryWbApi",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\Biryani.jpg",
+      "SourceId": "FoodDeliveryWbApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\",
+      "BasePath": "_content/FoodDeliveryWbApi",
+      "RelativePath": "images/Biryani#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "xppmj670vl",
+      "Integrity": "S5ms3WXaXsaMtDw3yDPlLrygEnvb5ToH2OSIPYY1LtA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\Biryani.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\BurgerImage.jpg",
+      "SourceId": "FoodDeliveryWbApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\",
+      "BasePath": "_content/FoodDeliveryWbApi",
+      "RelativePath": "images/BurgerImage#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "nakc5lq2ea",
+      "Integrity": "QVU9lUx3ZPyd7NGzTk8NrZ2R6SlujamapnDgAtnS/9c=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\BurgerImage.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\d717b24f-4070-43f0-aaab-85844a4dca6a.jpg",
+      "SourceId": "FoodDeliveryWbApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\",
+      "BasePath": "_content/FoodDeliveryWbApi",
+      "RelativePath": "images/d717b24f-4070-43f0-aaab-85844a4dca6a#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "1315iwogoj",
+      "Integrity": "veYGgw5LV2cP69D/3LoaoJiFvGUbhoDjLFWGhREEXdY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\d717b24f-4070-43f0-aaab-85844a4dca6a.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\e134d48c-a9e2-4497-8da2-5a904464daef.jpg",
+      "SourceId": "FoodDeliveryWbApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\",
+      "BasePath": "_content/FoodDeliveryWbApi",
+      "RelativePath": "images/e134d48c-a9e2-4497-8da2-5a904464daef#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "lsm2v0u76y",
+      "Integrity": "5f4hjPBRjAsYINRImKNV6v+5X4yQO/jA/2MxaQMwJik=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\e134d48c-a9e2-4497-8da2-5a904464daef.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\FriedRice.jpg",
+      "SourceId": "FoodDeliveryWbApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\",
+      "BasePath": "_content/FoodDeliveryWbApi",
+      "RelativePath": "images/FriedRice#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "lsm2v0u76y",
+      "Integrity": "5f4hjPBRjAsYINRImKNV6v+5X4yQO/jA/2MxaQMwJik=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\FriedRice.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\Noodles.jpg",
+      "SourceId": "FoodDeliveryWbApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\",
+      "BasePath": "_content/FoodDeliveryWbApi",
+      "RelativePath": "images/Noodles#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "u5098o5jk4",
+      "Integrity": "7h5/aCPxLDyCEnRL13pZTamOqCwL0Mc3ymdayTaRCmA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\Noodles.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\Pizza.jpg",
+      "SourceId": "FoodDeliveryWbApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\",
+      "BasePath": "_content/FoodDeliveryWbApi",
+      "RelativePath": "images/Pizza#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "w6woqkfnos",
+      "Integrity": "CG1duhC58bemlq6Fc5GJhT5l2W59DgVQm+N0wfMdnVk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\Pizza.jpg"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "images/Biryani.jpg",
+      "AssetFile": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\Biryani.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "89571"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"S5ms3WXaXsaMtDw3yDPlLrygEnvb5ToH2OSIPYY1LtA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 09:22:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-S5ms3WXaXsaMtDw3yDPlLrygEnvb5ToH2OSIPYY1LtA="
+        }
+      ]
+    },
+    {
+      "Route": "images/Biryani.xppmj670vl.jpg",
+      "AssetFile": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\Biryani.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "89571"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"S5ms3WXaXsaMtDw3yDPlLrygEnvb5ToH2OSIPYY1LtA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 09:22:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xppmj670vl"
+        },
+        {
+          "Name": "label",
+          "Value": "images/Biryani.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-S5ms3WXaXsaMtDw3yDPlLrygEnvb5ToH2OSIPYY1LtA="
+        }
+      ]
+    },
+    {
+      "Route": "images/BurgerImage.jpg",
+      "AssetFile": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\BurgerImage.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "67870"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QVU9lUx3ZPyd7NGzTk8NrZ2R6SlujamapnDgAtnS/9c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 09:23:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-QVU9lUx3ZPyd7NGzTk8NrZ2R6SlujamapnDgAtnS/9c="
+        }
+      ]
+    },
+    {
+      "Route": "images/BurgerImage.nakc5lq2ea.jpg",
+      "AssetFile": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\BurgerImage.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "67870"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QVU9lUx3ZPyd7NGzTk8NrZ2R6SlujamapnDgAtnS/9c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 09:23:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nakc5lq2ea"
+        },
+        {
+          "Name": "label",
+          "Value": "images/BurgerImage.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-QVU9lUx3ZPyd7NGzTk8NrZ2R6SlujamapnDgAtnS/9c="
+        }
+      ]
+    },
+    {
+      "Route": "images/d717b24f-4070-43f0-aaab-85844a4dca6a.1315iwogoj.jpg",
+      "AssetFile": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\d717b24f-4070-43f0-aaab-85844a4dca6a.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "52639"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"veYGgw5LV2cP69D/3LoaoJiFvGUbhoDjLFWGhREEXdY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 10:25:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1315iwogoj"
+        },
+        {
+          "Name": "label",
+          "Value": "images/d717b24f-4070-43f0-aaab-85844a4dca6a.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-veYGgw5LV2cP69D/3LoaoJiFvGUbhoDjLFWGhREEXdY="
+        }
+      ]
+    },
+    {
+      "Route": "images/d717b24f-4070-43f0-aaab-85844a4dca6a.jpg",
+      "AssetFile": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\d717b24f-4070-43f0-aaab-85844a4dca6a.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "52639"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"veYGgw5LV2cP69D/3LoaoJiFvGUbhoDjLFWGhREEXdY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 10:25:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-veYGgw5LV2cP69D/3LoaoJiFvGUbhoDjLFWGhREEXdY="
+        }
+      ]
+    },
+    {
+      "Route": "images/e134d48c-a9e2-4497-8da2-5a904464daef.jpg",
+      "AssetFile": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\e134d48c-a9e2-4497-8da2-5a904464daef.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "548819"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5f4hjPBRjAsYINRImKNV6v+5X4yQO/jA/2MxaQMwJik=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 14:00:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5f4hjPBRjAsYINRImKNV6v+5X4yQO/jA/2MxaQMwJik="
+        }
+      ]
+    },
+    {
+      "Route": "images/e134d48c-a9e2-4497-8da2-5a904464daef.lsm2v0u76y.jpg",
+      "AssetFile": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\e134d48c-a9e2-4497-8da2-5a904464daef.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "548819"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5f4hjPBRjAsYINRImKNV6v+5X4yQO/jA/2MxaQMwJik=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 14:00:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lsm2v0u76y"
+        },
+        {
+          "Name": "label",
+          "Value": "images/e134d48c-a9e2-4497-8da2-5a904464daef.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5f4hjPBRjAsYINRImKNV6v+5X4yQO/jA/2MxaQMwJik="
+        }
+      ]
+    },
+    {
+      "Route": "images/FriedRice.jpg",
+      "AssetFile": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\FriedRice.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "548819"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5f4hjPBRjAsYINRImKNV6v+5X4yQO/jA/2MxaQMwJik=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 13:59:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5f4hjPBRjAsYINRImKNV6v+5X4yQO/jA/2MxaQMwJik="
+        }
+      ]
+    },
+    {
+      "Route": "images/FriedRice.lsm2v0u76y.jpg",
+      "AssetFile": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\FriedRice.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "548819"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5f4hjPBRjAsYINRImKNV6v+5X4yQO/jA/2MxaQMwJik=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 13:59:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lsm2v0u76y"
+        },
+        {
+          "Name": "label",
+          "Value": "images/FriedRice.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5f4hjPBRjAsYINRImKNV6v+5X4yQO/jA/2MxaQMwJik="
+        }
+      ]
+    },
+    {
+      "Route": "images/Noodles.jpg",
+      "AssetFile": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\Noodles.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "222532"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7h5/aCPxLDyCEnRL13pZTamOqCwL0Mc3ymdayTaRCmA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 13:52:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7h5/aCPxLDyCEnRL13pZTamOqCwL0Mc3ymdayTaRCmA="
+        }
+      ]
+    },
+    {
+      "Route": "images/Noodles.u5098o5jk4.jpg",
+      "AssetFile": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\Noodles.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "222532"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7h5/aCPxLDyCEnRL13pZTamOqCwL0Mc3ymdayTaRCmA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 13:52:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "u5098o5jk4"
+        },
+        {
+          "Name": "label",
+          "Value": "images/Noodles.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7h5/aCPxLDyCEnRL13pZTamOqCwL0Mc3ymdayTaRCmA="
+        }
+      ]
+    },
+    {
+      "Route": "images/Pizza.jpg",
+      "AssetFile": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\Pizza.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "350972"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CG1duhC58bemlq6Fc5GJhT5l2W59DgVQm+N0wfMdnVk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 09:21:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CG1duhC58bemlq6Fc5GJhT5l2W59DgVQm+N0wfMdnVk="
+        }
+      ]
+    },
+    {
+      "Route": "images/Pizza.w6woqkfnos.jpg",
+      "AssetFile": "C:\\Users\\ravi\\OneDrive\\Desktop\\DotNet\\FoodDelivery\\FoodDeliveryWbApi\\wwwroot\\images\\Pizza.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "350972"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CG1duhC58bemlq6Fc5GJhT5l2W59DgVQm+N0wfMdnVk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 09:21:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "w6woqkfnos"
+        },
+        {
+          "Name": "label",
+          "Value": "images/Pizza.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CG1duhC58bemlq6Fc5GJhT5l2W59DgVQm+N0wfMdnVk="
+        }
+      ]
+    }
+  ]
+}

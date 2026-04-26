@@ -1,0 +1,580 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "images/Biryani.jpg",
+      "AssetFile": "images/Biryani.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "89571"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"S5ms3WXaXsaMtDw3yDPlLrygEnvb5ToH2OSIPYY1LtA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 09:22:20 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-S5ms3WXaXsaMtDw3yDPlLrygEnvb5ToH2OSIPYY1LtA="
+        }
+      ]
+    },
+    {
+      "Route": "images/Biryani.xppmj670vl.jpg",
+      "AssetFile": "images/Biryani.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "89571"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"S5ms3WXaXsaMtDw3yDPlLrygEnvb5ToH2OSIPYY1LtA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 09:22:20 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xppmj670vl"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-S5ms3WXaXsaMtDw3yDPlLrygEnvb5ToH2OSIPYY1LtA="
+        },
+        {
+          "Name": "label",
+          "Value": "images/Biryani.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/BurgerImage.jpg",
+      "AssetFile": "images/BurgerImage.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "67870"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QVU9lUx3ZPyd7NGzTk8NrZ2R6SlujamapnDgAtnS/9c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 09:23:03 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-QVU9lUx3ZPyd7NGzTk8NrZ2R6SlujamapnDgAtnS/9c="
+        }
+      ]
+    },
+    {
+      "Route": "images/BurgerImage.nakc5lq2ea.jpg",
+      "AssetFile": "images/BurgerImage.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "67870"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QVU9lUx3ZPyd7NGzTk8NrZ2R6SlujamapnDgAtnS/9c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 09:23:03 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nakc5lq2ea"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-QVU9lUx3ZPyd7NGzTk8NrZ2R6SlujamapnDgAtnS/9c="
+        },
+        {
+          "Name": "label",
+          "Value": "images/BurgerImage.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/FriedRice.jpg",
+      "AssetFile": "images/FriedRice.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "548819"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5f4hjPBRjAsYINRImKNV6v+5X4yQO/jA/2MxaQMwJik=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 13:59:54 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5f4hjPBRjAsYINRImKNV6v+5X4yQO/jA/2MxaQMwJik="
+        }
+      ]
+    },
+    {
+      "Route": "images/FriedRice.lsm2v0u76y.jpg",
+      "AssetFile": "images/FriedRice.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "548819"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5f4hjPBRjAsYINRImKNV6v+5X4yQO/jA/2MxaQMwJik=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 13:59:54 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lsm2v0u76y"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5f4hjPBRjAsYINRImKNV6v+5X4yQO/jA/2MxaQMwJik="
+        },
+        {
+          "Name": "label",
+          "Value": "images/FriedRice.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/Noodles.jpg",
+      "AssetFile": "images/Noodles.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "222532"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7h5/aCPxLDyCEnRL13pZTamOqCwL0Mc3ymdayTaRCmA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 13:52:56 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7h5/aCPxLDyCEnRL13pZTamOqCwL0Mc3ymdayTaRCmA="
+        }
+      ]
+    },
+    {
+      "Route": "images/Noodles.u5098o5jk4.jpg",
+      "AssetFile": "images/Noodles.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "222532"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7h5/aCPxLDyCEnRL13pZTamOqCwL0Mc3ymdayTaRCmA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 13:52:56 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "u5098o5jk4"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7h5/aCPxLDyCEnRL13pZTamOqCwL0Mc3ymdayTaRCmA="
+        },
+        {
+          "Name": "label",
+          "Value": "images/Noodles.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/Pizza.jpg",
+      "AssetFile": "images/Pizza.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "350972"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CG1duhC58bemlq6Fc5GJhT5l2W59DgVQm+N0wfMdnVk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 09:21:37 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CG1duhC58bemlq6Fc5GJhT5l2W59DgVQm+N0wfMdnVk="
+        }
+      ]
+    },
+    {
+      "Route": "images/Pizza.w6woqkfnos.jpg",
+      "AssetFile": "images/Pizza.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "350972"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CG1duhC58bemlq6Fc5GJhT5l2W59DgVQm+N0wfMdnVk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 09:21:37 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "w6woqkfnos"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CG1duhC58bemlq6Fc5GJhT5l2W59DgVQm+N0wfMdnVk="
+        },
+        {
+          "Name": "label",
+          "Value": "images/Pizza.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/d717b24f-4070-43f0-aaab-85844a4dca6a.1315iwogoj.jpg",
+      "AssetFile": "images/d717b24f-4070-43f0-aaab-85844a4dca6a.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "52639"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"veYGgw5LV2cP69D/3LoaoJiFvGUbhoDjLFWGhREEXdY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 10:25:17 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1315iwogoj"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-veYGgw5LV2cP69D/3LoaoJiFvGUbhoDjLFWGhREEXdY="
+        },
+        {
+          "Name": "label",
+          "Value": "images/d717b24f-4070-43f0-aaab-85844a4dca6a.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/d717b24f-4070-43f0-aaab-85844a4dca6a.jpg",
+      "AssetFile": "images/d717b24f-4070-43f0-aaab-85844a4dca6a.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "52639"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"veYGgw5LV2cP69D/3LoaoJiFvGUbhoDjLFWGhREEXdY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 10:25:17 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-veYGgw5LV2cP69D/3LoaoJiFvGUbhoDjLFWGhREEXdY="
+        }
+      ]
+    },
+    {
+      "Route": "images/e134d48c-a9e2-4497-8da2-5a904464daef.jpg",
+      "AssetFile": "images/e134d48c-a9e2-4497-8da2-5a904464daef.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "548819"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5f4hjPBRjAsYINRImKNV6v+5X4yQO/jA/2MxaQMwJik=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 14:00:29 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5f4hjPBRjAsYINRImKNV6v+5X4yQO/jA/2MxaQMwJik="
+        }
+      ]
+    },
+    {
+      "Route": "images/e134d48c-a9e2-4497-8da2-5a904464daef.lsm2v0u76y.jpg",
+      "AssetFile": "images/e134d48c-a9e2-4497-8da2-5a904464daef.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "548819"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5f4hjPBRjAsYINRImKNV6v+5X4yQO/jA/2MxaQMwJik=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 14:00:29 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lsm2v0u76y"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5f4hjPBRjAsYINRImKNV6v+5X4yQO/jA/2MxaQMwJik="
+        },
+        {
+          "Name": "label",
+          "Value": "images/e134d48c-a9e2-4497-8da2-5a904464daef.jpg"
+        }
+      ]
+    }
+  ]
+}
